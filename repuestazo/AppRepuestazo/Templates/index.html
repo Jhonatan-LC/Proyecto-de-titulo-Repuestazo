@@ -6,17 +6,556 @@
     <title>Repuestazo</title>
     {% load static %}
     <link rel="stylesheet" type="text/css" href="{% static 'DiseñoInicio.css' %}">
-    <!-- Boostrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
-<nav class="navbar bg-body-tertiary">
-
 <body>
     <!-- Inicio navbar-->
-    <div class="container-fluid">
-        <a class="navbar-brand" href="#">Navbar</a>
-      </div>
-    </nav>
+    <header>
+        <nav class="header">
+            <    <div id="menu-btn" class="fas fa-bars"></div>
+
+            <a href="#" class="logo"> <span>REPU</span>Estazo</a>
+        
+            <nav class="navbar">
+                <a href="#home">Inicio</a>
+                <a href="#vehicles">Repuestos</a>
+                <a href="#services">Llantas</a>
+                <a href="#featured">Tuning</a>
+                <a href="#reviews">Los mas vistos</a>
+                <a href="#contact">contact</a>
+            </nav>
+        
+            <div id="login-btn">
+                <button class="btn">login</button>
+                <i class="far fa-user"></i>
+            </div>
+        </nav>
+    </header>
+
+    <div class="login-form-container">
+
+        <span id="close-login-form" class="fas fa-times"></span>
+    
+        <form action="">
+            <h3>user login</h3>
+            <input type="email" placeholder="email" class="box">
+            <input type="password" placeholder="password" class="box">
+            <p> forget your password <a href="#">click here</a> </p>
+            <input type="submit" value="login" class="btn">
+            <p>or login with</p>
+            <div class="buttons">
+                <a href="#" class="btn"> google </a>
+                <a href="#" class="btn"> facebook </a>
+            </div>
+            <p> don't have an account <a href="#">create one</a> </p>
+        </form>
+    
+    </div>
+
+    <section class="home" id="home">
+
+        <h3 data-speed="-2" class="home-parallax">REPUESTAZO</h3>
+    
+        <img data-speed="5" class="home-parallax" src="{% static 'images/home-img.png' %}" alt="">
+        <a data-speed="7" href="#" class="btn home-parallax" style="transform: translateX(0px) translateY(0px);">Explorar Repuestos</a>
+    
+    </section>
+    <section class="icons-container">
+
+        <div class="icons">
+            <i class="fas fa-tools"></i>
+            <div class="content">
+                <h3>1500+</h3>
+                <p>Mecanicos lo recomiendan</p>
+            </div>
+        </div>
+    
+        <div class="icons">
+            <i class="fas fa-car"></i>
+            <div class="content">
+                <h3>770+</h3>
+                <p>Variedades de Vehiculos</p>
+            </div>
+        </div>
+    
+        <div class="icons">
+            <i class="fas fa-users"></i>
+            <div class="content">
+                <h3>320+</h3>
+                <p>Clientes Conformes</p>
+            </div>
+        </div>
+    
+        <div class="icons">
+            <i class="fas fa-car"></i>
+            <div class="content">
+                <h3>1500+</h3>
+                <p>Repuestos</p>
+            </div>
+        </div>
+    
+    </section>
+
+
+    <section class="vehicles" id="vehicles">
+
+        <h1 class="heading"> Repuestos <span>Populares</span> </h1>
+    
+        <div class="swiper vehicles-slider">
+    
+            <div class="swiper-wrapper">
+    
+                <div class="swiper-slide box">
+                    
+                    <img src="{% static 'images/part1.png' %}" alt="">
+                    <div class="content">
+                        <h3>Motor Mitsubishi 2.0</h3>
+                        <div class="price"> precio :<span> </span> $800,000/- </div>
+                        <p>
+                            new
+                            <span class="fas fa-circle" style="color: black;">2021</span> 
+                            <span class="fas fa-circle" style="color: black;">mecanico</span> 
+                            <span class="fas fa-circle" style="color: black;">Deasel</span>
+                            <span class="fas fa-circle" style="color: black;">366 HP</span> 
+                        </p>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/part2.png' %}" alt="">
+                    <div class="content">
+                        <h3>Pistones de Motor</h3>
+                        <div class="price"> desde :<span> </span> $122,000/- </div>
+                        <p>
+                            new
+                            <span class="fas fa-circle" style="color: black;">BMW</span> 
+                            <span class="fas fa-circle" style="color: black;">MAZDA</span> 
+                            <span class="fas fa-circle" style="color: black;">FIAT</span>
+                            <span class="fas fa-circle" style="color: black;">LEXUS</span> 
+                        </p>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/part4.png' %}" alt="">
+                    <div class="content">
+                        <h3>Filtro de Aire Universal </h3>
+                        <div class="price">Precio <span> </span> $22,000/- </div>
+                        <p>
+                            new
+                            <span class="fas fa-circle" style="color: black;"> Generico</span>
+
+                        </p>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/part5.png' %}" alt="">
+                    <div class="content">
+                        <h3>Alternador Hyundai</h3>
+                        <div class="price"> <span> </span> $103,000/- </div>
+                        <p>
+                            
+                            <span class="fas fa-circle" style="color: black;">Nuevo</span>
+                        </p>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/part6.png' %}" alt="">
+                    <div class="content">
+                        <h3>Oferta en Neumaticos</h3>
+                        <div class="price"> Desde : <span> </span> $38,000/- </div>
+                        <p>
+                            new
+                            <span class="fas fa-circle" style="color: black;">155/65 R13</span> 
+                            <span class="fas fa-circle" style="color: black;">205/55 R16</span> 
+                            <span class="fas fa-circle" style="color: black;">195/65 R15</span>
+                            <span class="fas fa-circle" style="color: black;">Muchos mas....</span> 
+                        </p>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="image/vehicle-6.png" alt="">
+                    <div class="content">
+                        <h3>new model</h3>
+                        <div class="price"> <span>price : </span> $62,000/- </div>
+                        <p>
+                            new
+                            <span class="fas fa-circle"></span> 2021
+                            <span class="fas fa-circle"></span> automatic
+                            <span class="fas fa-circle"></span> petrol
+                            <span class="fas fa-circle"></span> 183mph
+                        </p>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+            </div>
+    
+            <div class="swiper-pagination"></div>
+    
+        </div>
+    
+    </section>
+    <section class="services" id="services">
+
+        <h1 class="heading"> Contamos con <span>TODO para tu coche</span> </h1>
+    
+        <div class="box-container">
+    
+            <div class="box">
+                <i class="fas fa-car"></i>
+                <h3>Tunning de autos</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, nisi.</p>
+                <a href="#" class="btn"> read more</a>
+            </div>
+    
+            <div class="box">
+                <i class="fas fa-tools"></i>
+                <h3>Auto Partes</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, nisi.</p>
+                <a href="#" class="btn"> read more</a>
+            </div>
+    
+            <div class="box">
+                <i class="fas fa-car-crash"></i>
+                <h3>Antivuelcos y Protecciones</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, nisi.</p>
+                <a href="#" class="btn"> read more</a>
+            </div>
+    
+            <div class="box">
+                <i class="fas fa-car-battery"></i>
+                <h3>Variedad de Baterias</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, nisi.</p>
+                <a href="#" class="btn"> read more</a>
+            </div>
+    
+            <div class="box">
+                <i class="fas fa-gas-pump"></i>
+                <h3>Lo mejor para el cuidado</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, nisi.</p>
+                <a href="#" class="btn"> read more</a>
+            </div>
+    
+            <div class="box">
+                <i class="fas fa-headset"></i>
+                <h3>Con asesoramiento de Mecanicos</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, nisi.</p>
+                <a href="#" class="btn"> read more</a>
+            </div>
+    
+        </div>
+    
+    </section>
+
+    <section class="featured" id="featured">
+
+        <h1 class="heading"> <span>Lo mejor</span> para tu Regalon</h1>
+    
+        <div class="swiper featured-slider">
+    
+           <div class="swiper-wrapper">
+    
+                <div class="swiper-slide box">
+                    <img src="image/car-1.png" alt="">
+                    <div class="content">
+                        <h3>new model</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="price">$55,000/-</div>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="image/car-2.png" alt="">
+                    <div class="content">
+                        <h3>new model</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="price">$55,000/-</div>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="image/car-3.png" alt="">
+                    <div class="content">
+                        <h3>new model</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="price">$55,000/-</div>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="image/car-4.png" alt="">
+                    <div class="content">
+                        <h3>new model</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="price">$55,000/-</div>
+                        <a href="#" class="btn">check out</a>
+                    </div>
+                </div>
+    
+           </div>
+    
+           <div class="swiper-pagination"></div>
+    
+        </div>
+    
+        <div class="swiper featured-slider">
+    
+            <div class="swiper-wrapper">
+                 <div class="swiper-slide box">
+                     <img src="image/car-5.png" alt="">
+                     <div class="content">
+                         <h3>new model</h3>
+                         <div class="stars">
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star-half-alt"></i>
+                         </div>
+                         <div class="price">$55,000/-</div>
+                         <a href="#" class="btn">check out</a>
+                     </div>
+                 </div>
+     
+                 <div class="swiper-slide box">
+                     <img src="image/car-6.png" alt="">
+                     <div class="content">
+                         <h3>new model</h3>
+                         <div class="stars">
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star-half-alt"></i>
+                         </div>
+                         <div class="price">$55,000/-</div>
+                         <a href="#" class="btn">check out</a>
+                     </div>
+                 </div>
+     
+                 <div class="swiper-slide box">
+                     <img src="image/car-7.png" alt="">
+                     <div class="content">
+                         <h3>new model</h3>
+                         <div class="stars">
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star-half-alt"></i>
+                         </div>
+                         <div class="price">$55,000/-</div>
+                         <a href="#" class="btn">check out</a>
+                     </div>
+                 </div>
+     
+                 <div class="swiper-slide box">
+                     <img src="image/car-8.png" alt="">
+                     <div class="content">
+                         <h3>new model</h3>
+                         <div class="stars">
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star"></i>
+                             <i class="fas fa-star-half-alt"></i>
+                         </div>
+                         <div class="price">$55,000/-</div>
+                         <a href="#" class="btn">check out</a>
+                     </div>
+                 </div>
+     
+            </div>
+     
+            <div class="swiper-pagination"></div>
+     
+         </div>
+    
+    </section>
+
+    <section class="newsletter">
+    
+        <h3>suscribete y cotiza Gratis</h3>
+        <h4>Haga clic en el botón Suscribirse para obtener más actualizaciones sobre los nuevos modelos próximos del repuestos para tu auto.</h4>
+    
+       <form action="">
+            <input type="email" placeholder="ingresa tu correo">
+            <input type="submit" value="suscribete">
+       </form>
+    
+    </section>
+
+    <section class="reviews" id="reviews">
+
+        <h1 class="heading"> Usuariois <span>Felices</span> </h1>
+    
+        <div class="swiper review-slider">
+    
+            <div class="swiper-wrapper">
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/pic-5.png' %}" alt="">
+                    <div class="content">
+                        <h4>no esperaba encontrar todo en un mismo lugar</h4>
+                        <h3>Mario Toloza</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/mecanico.jpg' %}" alt="">
+                    <div class="content">
+                        <h4>Los mejores Precios estan aqui</h4>
+                        <h3>Jireh Motors</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="swiper-slide box">
+                    <img src="{% static 'images/taller mecanico.jpg' %}" alt="">
+                    <div class="content">
+                        <h4>encontré la pieza que necesitaba</h4>
+                        <h3>Taller F1</h3>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+    
+        </div>
+    
+    </section>
+    
+    <section class="contact" id="contact">
+    
+        <h1 class="heading"><span>Comentanos</span> tu experiencia  </h1>
+    
+        <div class="row">
+    
+            <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.7535496949167!2d-70.5836708591567!3d-33.58574757344713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662d718a032972d%3A0x45da5699698e2261!2sINACAP%20Puente%20Alto!5e0!3m2!1sen!2scl!4v1729576046696!5m2!1sen!2scl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></>" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    
+            <form action="">
+                <h3>Ingresa tus datos</h3>
+                <input type="text" placeholder="Nombre" class="box">
+                <input type="email" placeholder="Correo Electronico" class="box">
+                <input type="tel" placeholder="Opinion" class="box">
+                <textarea placeholder="Expláyate con nostros" class="box" cols="30" rows="10"></textarea>
+                <input type="submit" value="enviar Mensaje" class="btn">
+            </form>
+    
+        </div>
+    
+    </section>
+    
+    <section class="footer" id="footer">
+    
+        <div class="box-container">
+    
+            <div class="box">
+                <h3>Tus tiendas favoritas</h3>
+                <a href="https://www.autoplanet.cl/"> <i class="fas fa-map-marker-alt"></i> AutoPlanet </a>
+                <a href="https://tuningchile.cl/"> <i class="fas fa-map-marker-alt"></i> TuningChile </a>
+                <a href="https://llantasdelpacifico.cl/"> <i class="fas fa-map-marker-alt"></i> LlantasPacifico </a>
+                <a href="https://ventastore.cl/"> <i class="fas fa-map-marker-alt"></i> VentaStore </a>
+                <a href="https://repuestosdaytona.cl/"> <i class="fas fa-map-marker-alt"></i> RepuestosDaytona </a>
+            </div>
+    
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="#"> <i class="fas fa-arrow-right"></i> home </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> vehicles </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> services </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> featured </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> reviews </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> contact </a>
+            </div>
+    
+            <div class="box">
+                <h3>Contactanos</h3>
+                <a href="#"> <i class="fas fa-phone"></i> +56 977861562 </a>
+                <a href="#"> <i class="fas fa-phone"></i> +56 947567957 </a>
+                <a href="#"> <i class="fas fa-envelope"></i> rodrigo.jaramillo@inacapmail.cl </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> EL MEJOR PROYECTO </a>
+            </div>
+    
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"> <i class="fab fa-facebook-f"></i> facebook </a>
+                <a href="#"> <i class="fab fa-twitter"></i> twitter </a>
+                <a href="#"> <i class="fab fa-instagram"></i> instagram </a>
+                <a href="#"> <i class="fab fa-linkedin"></i> linkedin </a>
+                <a href="#"> <i class="fab fa-pinterest"></i> pinterest </a>
+            </div>
+    
+        </div>
+    
+    
+    </section>
+    
+    
+    
+    
+
+    {% include 'carrusel.html' %}
+    
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="{% static 'js/script.js' %}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>

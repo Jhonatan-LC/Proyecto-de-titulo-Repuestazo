@@ -1,0 +1,77 @@
+/* Opcional: Estilos para hacer el navbar más elegante y moderno */
+.navbar {
+    background-color: #ffffff; /* Fondo oscuro */
+    transition: background-color 0.3s ease; /* Transición suave */
+}
+
+.navbar-nav .nav-link {
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    color: #ffffff; /* Color claro */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: #002246; /* Color azul intenso al pasar el ratón */
+    color: #ffffff; /* Texto blanco en hover */
+    border-radius: 50px; /* Bordes completamente redondeados */
+}
+
+form .form-control {
+    border-radius: 50px; /* Barra de búsqueda redondeada */
+    padding-left: 15px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+form .btn-primary {
+    background-color: #002246;
+    border: none;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form .btn-primary:hover {
+    background-color: #002246; /* Color más oscuro al pasar el ratón */
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.2); /* Sombra más profunda */
+}
+
+/* Aumentar el ancho del botón de búsqueda */
+.btn-buscar {
+    width: 190px; /* Ajusta este valor según lo que necesites */
+}
+
+
+/* Controlar el tamaño del carrusel */
+.card {
+    width: 300px; /* Ajusta el ancho de la tarjeta */
+    margin: 0 auto; /* Centra la tarjeta */
+}
+
+.card-img-top {
+    max-height: 200px; /* Ajusta la altura de la imagen */
+    object-fit: cover; /* Asegura que la imagen no se deforme */
+}
+
+.short-description {
+    line-height: 14px;
+    font-size: 12px;
+    color: rgb(117, 123, 128);
+}
+
+.card-price {
+    font-size: 24px; /* Tamaño del precio */
+    color: #000; /* Color del precio */
+    font-weight: bold; /* Negrita para el precio */
+}
+
+.carousel-container {
+    display: flex; /* Habilita el flexbox */
+    justify-content: space-between; /* Espacia los elementos uniformemente */
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan si no hay suficiente espacio */
+}
+
+.MuiBox-root {
+    margin: 10px; /* Espacio entre las tarjetas */
+    flex: 1; /* Permite que cada tarjeta crezca para ocupar el espacio disponible */
+    min-width: 300px; /* Establece un ancho mínimo para cada tarjeta */
+}
