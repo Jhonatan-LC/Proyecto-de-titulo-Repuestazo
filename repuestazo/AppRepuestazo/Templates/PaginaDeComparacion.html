@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Repuesto</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .product-header {
+            flex: 1;
+            display: flex;
+            gap: 20px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .product-header img {
+            max-width: 300px;
+            border-radius: 10px;
+        }
+        .product-info {
+            flex: 2;
+        }
+        .product-info h1 {
+            font-size: 2em;
+            color: #333;
+        }
+        .product-info p {
+            font-size: 1.2em;
+            color: #777;
+        }
+        .performance {
+            background-color: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .performance h2 {
+            margin-bottom: 15px;
+        }
+        .bar {
+            background-color: #e0e0e0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .bar-inner {
+            height: 20px;
+            background-color: #007bff;
+            width: 70%; /* Cambia este valor según el rendimiento */
+        }
+        .stores {
+            flex: 1;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .store {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .store:last-child {
+            border-bottom: none;
+        }
+        .store h3 {
+            margin: 0;
+            font-size: 1.2em;
+        }
+        .store p {
+            margin: 5px 0;
+            color: #007bff;
+        }
+        .store a {
+            text-decoration: none;
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado del Producto -->
+        <div class="product-header">
+            <img src="imagen_repuesto.jpg" alt="Imagen del repuesto">
+            <div class="product-info">
+                <h1>Nombre del Repuesto</h1>
+                <p>Breve descripción del repuesto que explica sus características principales y beneficios.</p>
+            </div>
+        </div>
+
+        <!-- Sección de Rendimiento/Características -->
+        <div class="performance">
+            <h2>Rendimiento</h2>
+            <div class="bar">
+                <div class="bar-inner"></div>
+            </div>
+            <div class="bar">
+                <div class="bar-inner" style="width: 85%;"></div>
+            </div>
+            <div class="bar">
+                <div class="bar-inner" style="width: 60%;"></div>
+            </div>
+        </div>
+
+        <!-- Elección de Tienda/Precios -->
+        <div class="stores">
+            <h2>Elige tu tienda</h2>
+            <div class="store">
+                <h3>RS Tech</h3>
+                <p>Precio efectivo: $189.000</p>
+                <a href="#">Ver en tienda</a>
+            </div>
+            <div class="store">
+                <h3>Infographics Solutions</h3>
+                <p>Precio efectivo: $209.990</p>
+                <a href="#">Ver en tienda</a>
+            </div>
+            <div class="store">
+                <h3>Invasión Gamer</h3>
+                <p>Precio efectivo: $219.900</p>
+                <a href="#">Ver en tienda</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

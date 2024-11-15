@@ -1,0 +1,44 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparación de Repuestos</title>
+    
+    <link rel="stylesheet" href="{% static 'css/DiseñoFiltrado.css' %}">
+
+</head>
+<body>
+    <h1>Comparación de Repuestos en Mercado Libre y eBay</h1>
+
+    <!-- Formulario de búsqueda -->
+    <div class="search-container">
+        <form method="GET" action="">
+            <input type="text" name="query" value="{{ query }}" placeholder="Buscar repuestos...">
+            <button type="submit">Buscar</button>
+        </form>
+    </div>
+
+    <!-- Contenedor para productos de ambas APIs -->
+    <div class="container">
+        <div class="products-column">
+            <h2 >Repuestos automotrices</h2>
+            {% if productos_mercadolibre %}
+                {% for producto in productos_mercadolibre %}
+                    <div class="product-card">
+                        <img src="{{ producto.thumbnail }}" alt="{{ producto.title }}">
+                        <h2>{{ producto.title }}</h2>
+                        <p>Precio: ${{ producto.price }}</p>
+                        <a href="{{ producto.permalink }}" target="_blank">Ver en Mercado Libre</a>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No se encontraron productos en Mercado Libre.</p>
+            {% endif %}
+        </div>
+
+    </div>
+</body>
+</html>
